@@ -1,0 +1,9 @@
+.hero-slide {
+  grid-row: auto !important;
+  margin-top: 2rem;
+  visibility: visible !important;
+}
+
+#site-nav {
+  display: block;
+}
